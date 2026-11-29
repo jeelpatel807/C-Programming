@@ -1,5 +1,4 @@
-/* Write a C program to check whether the entered character is capital letter,small letter,digit or any special character.
-(Using if-else ladder) */
+/* Write a C program to check whether the entered character is capital letter,small letter,digit or any special character.(Using if-else ladder) */
 
 #include<stdio.h>
 int main(){

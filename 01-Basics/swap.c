@@ -1,4 +1,4 @@
-/* Write a C program to interchange two numbers using a temporary variable*/
+/* Write a C program to interchange two numbers using a temporary variable. */
 
 #include<stdio.h>
 int main(){

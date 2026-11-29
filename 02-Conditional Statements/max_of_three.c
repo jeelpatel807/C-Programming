@@ -1,4 +1,4 @@
-/* Write a C program to read three numbers from keyboard and find out maximum out of three (nested if else) */
+/* Write a C program to read three numbers from keyboard and find out maximum out of three.(Using nested if) */
 
 #include<stdio.h>
 int main(){

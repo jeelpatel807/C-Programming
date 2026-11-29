@@ -1,4 +1,5 @@
-/* Write a C program to read marks of the students from keyboard and check whether the student is pass or fail */ 
+/* Write a C program to read marks of the students from keyboard and check whether the student is pass or fail
+(Using if-else ladder) */
 
 #include<stdio.h>
 int main(){
